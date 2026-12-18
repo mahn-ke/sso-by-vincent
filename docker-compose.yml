@@ -25,7 +25,7 @@ services:
       - keycloak-network
   keycloak-postgres:
     container_name: keycloak_postgres
-    image: postgres:17.12
+    image: postgres:17.12@sha256:2c8b5bd9fc09bfde001dd6a6f7cd19294a20be098d555b64c945a1de8a233a49
     restart: always
     ports:
       - 5444:5432
